@@ -47,7 +47,7 @@ During everyday modeling, applying transforms and centering the origin is one of
 2. Open **Object > Apply > Rotation, Scale, Origin** (the same menu as `Ctrl+A` in the viewport, it appears right at the top of the menu).
 3. The result is reported in the status bar, for example *Applied rotation and scale, centered origins on 3 object(s)*.
 
-![Object > Apply menu with the new entry Rotation, Scale, Origin at the top](docs/images/object_apply_menu.png)
+![Object > Apply menu with the new entry Apply Rotation, Scale, Origin at the top](docs/images/object_apply_menu.png)
 
 The command supports **Undo**.
 
