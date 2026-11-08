@@ -1,6 +1,6 @@
 # Apply Rotation, Scale, Origin
 
-One menu entry that does three things you normally do by hand on every imported or modelled asset: **apply rotation**, **apply scale**, and **move the origin to the centre of the geometry**. It does this safely: it checks the selection first, keeps children and everything else in place, and puts everything back if something goes wrong.
+One menu entry that does three things you normally do by hand: **apply rotation**, **apply scale**, and **move the origin to the centre of the geometry**. It does this safely: it checks the selection first, keeps children and everything else in place, and puts everything back if something goes wrong.
 
 > **Blender 4.0 or newer.** Works on **meshes and curves** in Object Mode.
 
@@ -23,19 +23,19 @@ One menu entry that does three things you normally do by hand on every imported 
 
 ## Why
 
-Game engines and many other tools expect clean transforms: rotation at 0, scale at 1, and an origin that sits on the object. In Blender that normally means:
+During everyday modeling, applying transforms and centering the origin is one of the most repetitive routines in Blender. Doing this manually means repeating two separate steps over and over:
 
-1. `Ctrl+A` → Rotation & Scale
-2. Right-click → Set Origin → Origin to Geometry
+1. `Ctrl+A` > Rotation & Scale
+2. Right-click > Set Origin > Origin to Geometry
 
-...for every object, while watching out for children that jump, shared mesh data that changes other objects, and animation that breaks. This add-on does both steps in one click and checks for those problems before it touches anything.
+...for every object, while watching out for children that jump and for shared mesh data that changes other objects. This add-on does both steps in one click and checks for those problems before it touches anything.
 
 ---
 
 ## Installation
 
-1. Download `arso.zip` from the [Releases](../../releases) page (or use **Code → Download ZIP**).
-2. In Blender open **Edit → Preferences → Add-ons**.
+1. Download `arso-x_y_z.zip` from the [Releases](../../releases) page (or use **Code > Download ZIP**).
+2. In Blender open **Edit > Preferences > Add-ons**.
 3. Open the drop-down in the top right, choose **Install from Disk…** and pick the zip.
 4. Enable **Apply Rotation, Scale, Origin**.
 
@@ -44,12 +44,10 @@ Game engines and many other tools expect clean transforms: rotation at 0, scale 
 ## Usage
 
 1. Switch to **Object Mode** and select one or more meshes or curves.
-2. Open **Object → Apply → Rotation, Scale, Origin** (the same menu as `Ctrl+A` in the viewport).
+2. Open **Object > Apply > Rotation, Scale, Origin** (the same menu as `Ctrl+A` in the viewport, it appears right at the top of the menu).
 3. The result is reported in the status bar, for example *Applied rotation and scale, centered origins on 3 object(s)*.
 
-You can also search for **Apply Rotation, Scale, Origin** with `F3`. The operator id is `object.apply_rotation_scale_origin`, so you can assign it a shortcut.
-
-![The Object → Apply menu with the new entry at the top](docs/images/object_apply_menu.png)
+![Object > Apply menu with the new entry Rotation, Scale, Origin at the top](docs/images/object_apply_menu.png)
 
 The command supports **Undo**.
 
